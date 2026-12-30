@@ -38,7 +38,7 @@ options = {
 		position: 'right',
 	},
 };
-var labels = <%=  raw labels %>
+var labels = <%= raw labels.to_json %>
 var datas = <%= datas %>
 for (var index = 0; index < labels.length; ++index) {
     config.datasets[0].data.push(datas[index]);

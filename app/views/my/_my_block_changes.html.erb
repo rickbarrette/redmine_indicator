@@ -42,9 +42,9 @@ options = {
         }]
     }
 };
-var labels = <%=  raw labels %>
+var labels = <%= raw labels.to_json %>
 var datas = <%= datas %>
-var titles = <%= raw titles %>
+var titles = <%= raw titles.to_json %>
 for (var indexd = 0; indexd < datas.length; ++indexd) {
     data = datas[indexd]
     var colorName = colorNames[indexd % colorNames.length];
